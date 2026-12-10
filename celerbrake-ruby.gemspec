@@ -46,7 +46,7 @@ DESC
   s.add_development_dependency 'rspec-its', '~> 1.2'
   s.add_development_dependency 'rake', '~> 13'
   s.add_development_dependency 'pry', '~> 0'
-  s.add_development_dependency 'webmock', '~> 3.8'
+  s.add_development_dependency 'webmock', '~> 4.4'
   s.add_development_dependency 'benchmark-ips', '~> 2'
   s.add_development_dependency 'yard', '~> 0.9'
 end
